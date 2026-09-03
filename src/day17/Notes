@@ -1,0 +1,76 @@
+
+Wrapper Classes
+
+int --- Integer  
+float --- Float  
+double --- Double  
+char --- Character  
+boolean --- Boolean  
+
+String price1 = "150.50";
+String price2 = "120.50";
+
+price1 + price2
+
+Scenario 1 --- String ----> int, double, boolean, char  
+Scenario 2 --- int, double, boolean, char -----> String
+
+1) String ---> int       Integer.parseInt(String value)
+2) String ---> double    Double.parseDouble(String value)
+3) String ---> bool      Boolean.parseBoolean(String value)
+4) String ---> char		 Not possible
+
+any data type--------> string
+String.valueOf()--> Convert all primitive data type into string format
+
+
+ArrayList arr = new ArrayList();
+ArrayList<Integer> arr= new ArrayList<Integer>();  //valid
+ArrayList<int> arr = new ArrayList<int>();  // not valid
+
+
+
+Package & access modifier
+-------------------------
+
+built-in package
+user defined package
+
+
+access modifiers - defines scope of variables and methods
+-----------------
+
+1) public
+2) protected
+3) default - access only within the package 
+4) private - access only within the class
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

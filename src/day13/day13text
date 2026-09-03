@@ -1,0 +1,26 @@
+
+
+public static void main(String [] args)  // valid
+{
+}
+
+static public void main(String [] args)  // valid
+{
+}
+
+public void static main(String [] args)  //invalid because void and main should be together
+{
+}
+
+void main(String [] args) public static  // invalid because after parameter we cannot write anything
+{
+}
+
+public static void main(int a[])  // valid but JVM will not start execution from here
+{
+}
+
+
+
+
+
