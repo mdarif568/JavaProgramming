@@ -20,8 +20,8 @@ public class StringComparison {
 		System.out.println(s1);
 		System.out.println(s2);
 		
-		System.out.println(s1==s2);  //false         //use to compare the objects
-		System.out.println(s1.equals(s2));  //true      //use compare values of objects
+		System.out.println(s1==s2);  //false         	//use to compare the objects
+		System.out.println(s1.equals(s2));  //true      //use to compare values of objects
 		// we will see these when we create an object through new keyword.
 		*/
 		
@@ -33,7 +33,6 @@ public class StringComparison {
 		System.out.println(s1==s2);  //false      //s1 is not an object and s2 is another object
 		System.out.println(s1.equals(s2));  //true     // values are same 
 		*/
-		
 		
 		// Case 4
 		String s1 = "abc";
@@ -48,16 +47,5 @@ public class StringComparison {
 		
 		System.out.println(s1==s3);  //false
 		System.out.println(s1.equals(s3));  //true
-		
-		
-		
-		
-		
-		
-		
-		
-		
-
 	}
-
 }

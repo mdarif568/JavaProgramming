@@ -1,0 +1,82 @@
+
+	Day - 13
+	--------
+	
+	this keyword
+	------------
+	
+	this keyword is use to differentiate class variable and local variable.
+	
+	this.variable always represents class variable.	
+	
+	We don't have Global Variable in Java because Global variable should be defined outside of the class.
+	
+	
+	
+	
+	2 types of variables
+	--------------------
+	1) class variable/ instance variable
+	2) local variable
+	
+	
+	
+	static keyword
+	--------------
+	
+	static keyword can be applied to the variables & methods
+	
+	static variables 
+	static methods
+	
+	non-static variables
+	non-static methods
+	
+	1) static methods can access static stuff directly(without object)
+	2) static methods can access non-static stuff through object. 
+	3) non-static methods can access everything directly.
+	
+	class Test
+	{
+		static String s = "welcome";
+		Test.s.length();
+	}
+	
+	class System
+	{
+		static PrintStream out;
+		System.out.println();
+	}
+	
+	here System is a pre-defined class and out is a static variable of PrintStream type and println()
+	is a method in PrintStream class.
+	
+	
+	
+	
+
+
+	public static void main(String [] args)  // valid
+	{
+	}
+	
+	static public void main(String [] args)  // valid
+	{
+	}
+	
+	public void static main(String [] args)  //invalid because void and main should be together
+	{
+	}
+	
+	void main(String [] args) public static  // invalid because after parameter we cannot write anything
+	{
+	}
+	
+	public static void main(int a[])  // valid but JVM will not start execution from here
+	{
+	}
+
+
+
+
+

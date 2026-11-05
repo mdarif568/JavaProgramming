@@ -1,0 +1,22 @@
+
+	Day - 16
+	--------
+	
+	Abstraction
+	-----------
+	Abstraction is a process of hiding implementation details and showing only functionality to the user. 
+	
+	1) Abstract class
+	2) Interface
+	
+	Interface
+	---------
+	1) An Interface is a blueprint of a class.
+	2) Interface contains final and static variables.
+	3) Interface contains abstract methods.
+	4) An abstract method is a method that contains signature but not body. (Un-implemented methods)
+	5) Methods in Interface are public. 
+	6) 
+	
+	
+	

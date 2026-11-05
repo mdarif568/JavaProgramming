@@ -1,0 +1,53 @@
+
+	Day - 12
+	--------
+	
+	Polymorphism
+	------------
+	
+	One thing can have many forms
+	
+	Shape - circle, square, rectangle, triangle etc.
+	Water - vapour, ice, iceberg etc.
+	
+	We can achieve polymorphism using overloading.
+	
+	void m1()
+	void m1()
+	void m1()
+	
+	4 rules are applicable
+	----------------------
+	
+	1) Method names should be same
+	2) Number of parameter should be different
+	3) Order of parameter should be different
+	4) Data type of parameter should be different
+	
+	sum(int x, int y)  			sum(10, 2)
+	sum(int x, double y)		sum(10, 20.5)
+	sum(double x, int y)		sum(10.5, 20)
+	
+	
+	Encapsulation
+	-------------
+	
+	Wrapping up data and methods into a single unit(class) is called Encapsulation.
+	
+	1) All variable should be private
+	2) For every variables there should be 2 methods(get & set)
+	3) Variables can be operated only through methods.
+	
+	
+	Encapsulation means wrapping up data into one single class we make variables priavate
+	so that it cannot be access from anywhere else and we can operate variables only 
+	through setters and getters methods. 
+	
+	
+	
+	
+	
+	
+	
+	
+	

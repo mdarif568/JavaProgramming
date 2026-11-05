@@ -1,0 +1,69 @@
+
+Day - 10
+--------
+
+Object Oriented Programming
+---------------------------
+
+	class
+	object
+	Polymorphism
+	Encapsulation
+	Inheritance
+	Abstraction
+	
+	Any programming language support these features is called Object Oriented Programming language. 
+	
+	class
+	-----
+	class is a collection of attributes and behavior.
+	
+	Animal   --> Elephant, Dog, Horse etc.        // Animal is attribute and elephant are real objects of Animal class
+	Student  --> David, Scott, Kim etc.
+	Employee --> John, Smith, Marry  // Employee is a class and John, Smith, Marry are object of the class Employee
+	
+	we can say that class is a plan/blue print.
+	
+	object is an instance of a class.
+	
+	1) class is a collection of variables and methods.
+	2) class is logical entity/blue print.
+	3) will not occupy space in the memory.	
+	
+	class Employee
+	{
+		variables
+		methods
+	} 
+	
+	
+	object
+	------
+	without class we cannot be able to create an object.
+	
+	1) object is an instance of a class/ object will be created by using class
+	2) object is a physical entity
+	3) occupy space in memory
+	4) we can create multiple objects for single class
+	
+	we can create an object by using new keyword.
+	
+	Employee emp1 = new Employee();   // new Employee() is an object of the class Employee
+									 // Employee() is a constructor of class Employee
+	
+	why we create an object?
+	
+	 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	

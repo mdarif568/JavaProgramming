@@ -1,0 +1,48 @@
+
+	Day - 11
+	----------
+	
+	methods
+	-------
+	blocks or group of statements which will perform certain task.
+	we have to call the method through object
+	
+	1) No params      No return value
+	2) No params      Returns value
+	3) Takes params   No return value
+	4) Takes params   Returns value
+	
+	how many ways to store data into variables
+	------------------------------------------
+	1) Storing data into variable using object reference variables
+	2) Storing data into variable using method
+	3) Storing data into variable using Constructor
+	
+	
+	Method
+	------
+	1) Method name can be anything
+	2) Method may or may not return any value
+	3) When method is not returning any value then assign void
+	4) Method can take parameter/ arguments
+	5) We have to invoke/call methods explicitly through object
+	6) Used for specific login
+	
+	
+	Constructor
+	-----------
+	1) Constructor name should be same as class name
+	2) Constructor will never return a value (not even void)
+	3) We don't specify void
+	4) Constructor can take parameter/ arguments
+	5) Constructor automatically invoked at the time of object creation
+	6) Used for initializing values for the variables
+	
+	
+	
+	
+	
+	
+	
+	
+	

@@ -1,0 +1,38 @@
+
+	Day - 15
+	--------
+	
+	Method Overriding
+	-----------------
+	
+	Recreating the same method in child class as the parent class without changing the definition just 
+	changing the implementation part is called the Method Overriding.
+
+	Method Overloading 											Method Overriding
+	------------------                                          -----------------
+
+	Possible in single & multiple classes (inheritance).		Possible only in multiple classes (inheritance).
+	We should change the signature of the method.				We should NOT change the signature of the method, but the body we should change.
+	Method names are the same.									Method names are the same.
+	Belongs to polymorphism.									Belongs to inheritance.
+	
+	final
+	-----
+	
+	final - used for variables, methods, class
+	1) Variable - we cannot change the value of variable when declared as final
+	2) method - we cannot override methods in child class when declared as final in parent class.
+	3) class - we cannot extend the class when a class is declared as final.
+	
+	
+	super
+	-----
+	
+	1) super keyword is used to invoke the immediate parent class variable.
+	2) super keyword is used ot invoke the immediate parent class method.
+	
+	
+	
+	
+	
+	

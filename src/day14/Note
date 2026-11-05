@@ -1,0 +1,39 @@
+	
+	Day-14
+	------
+	
+	Inheritance
+	-----------
+	
+	Acquiring all the properties (Variables) & behaviour (methods) from one class to another class 
+	is called inheritance.
+	
+	Objective
+	---------
+	
+	1. Re-usability
+	2. Avoid duplication
+	
+	Types
+	-----
+	
+	1. Single
+	2. Multi level
+	3. Hierarchy
+	4. Multiple
+	
+	Multiple Inheritance is not possible using classes because Object class is the default
+	parent class of all the classes and it has some default methods 
+	for all classes. If we inherit multiple classes then we will get ambuigity problem.
+	We can achieve multiple inheritance by using Interfaces. 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	

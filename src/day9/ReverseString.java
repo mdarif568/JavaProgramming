@@ -5,7 +5,7 @@ public class ReverseString {
     public static void main(String[] args)
     {
         // Approach 1 - length(), charAt()
-        /*
+        
         String s = "selenium";
         String rev = "";
 
@@ -14,29 +14,29 @@ public class ReverseString {
             rev = rev + s.charAt(i);
         }
         System.out.println("Reverse string is " + rev);
-        */
+        
 
         // Approach 2 - by converting string to char array type
-        /*
-        String s = "welcome";
-        String rev = "";
-        char a[] = s.toCharArray();
+        
+        String str = "welcome";
+        String revrs = "";
+        char a[] = str.toCharArray();
 
         for(int i = a.length - 1; i >= 0; i--)
         {
-            rev = rev + a[i];
+        	revrs = revrs + a[i];
         }
-        System.out.println("Reversed string is " + rev);
-        */
+        System.out.println("Reversed string is " + revrs);
+        
 
         // Approach 3 - using StringBuffer class
-        /*
-        StringBuffer sb = new StringBuffer("welcome");
-        System.out.println(sb.reverse());
-        */
+       
+        StringBuffer sbf = new StringBuffer("welcome");
+        System.out.println(sbf.reverse());
+        
 
         // Approach 4 - using StringBuilder class
-        StringBuilder sb = new StringBuilder("selenium");
-        System.out.println(sb.reverse());
+        StringBuilder sbl = new StringBuilder("selenium");
+        System.out.println(sbl.reverse());  
     }
 }
